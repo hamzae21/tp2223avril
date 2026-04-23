@@ -1,0 +1,79 @@
+/*h1 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}*/
+/*Kankhadmo google fonts ou kanhato link f head ou kandiro copy l hta l code dyal css ou past hna */
+/*p {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}*/
+
+h1 {
+    border-style: solid;
+    /*kaynin bzaf dyal style dyal border*/
+    border-width: 3px;
+    /*hadi kathakam f size dyal border wach ykoun r9i9 wla ghlid*/
+    border-color: blueviolet;
+    border-radius: 20px;
+}
+
+h1 {
+    border: 3px solid blueviolet;
+    border-radius: 20px;
+    /*hadi nafss lawla wlkn short one*/
+}
+
+p {
+    border-bottom: 3px solid red;
+    border-top: 3px solid yellow;
+    border-left: 3px dotted gold;
+    border-right: 3px dotted green;
+
+    border-radius: 10px;
+}
+
+a:link {
+    color: hsl(188, 100%, 50%);
+}
+
+a:hover {
+    color: red;
+    font-size: 1.1em;
+}
+
+a:active {
+    color: green;
+    font-size: 1.1em;
+}
+
+a:visited {
+    color: gray;
+}
+
+li:hover {
+    background-color: rgb(243, 243, 59);
+}
+
+li:not(:hover) {
+    background-color: gray;
+}
+
+#greeting p {
+    background-color: rgb(121, 228, 255);
+    padding: 10px;
+    display: none;
+}
+
+#greeting:hover p {
+    display: block;
+}
+
+/*-------------------------------pseudo-elements---------------------------*/

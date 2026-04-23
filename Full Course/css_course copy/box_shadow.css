@@ -1,0 +1,42 @@
+/*h1 {
+    text-shadow: 3px 3px 5px rgb(243, 61, 61), -3px 3px 5px rgb(61, 243, 222);
+}
+
+.box {
+    border: 5px solid;
+    font-size: 5em;
+    width: 250px;
+    height: 250px;
+}
+
+#box1 {
+    background-color: hsl(0, 100%, 60%);
+    margin-left: auto;
+}
+
+#box2 {
+    background-color: hsl(189, 100%, 55%);
+}*/
+
+.pagination {
+    text-align: center;
+}
+
+.pagination a {
+    margin-top: 310px;
+    color: black;
+    text-decoration: none;
+    padding: 8px 15px;
+    display: inline-block;
+}
+
+.pagination a.active2 {
+    background-color: rgb(79, 255, 79);
+    font-weight: bold;
+    border-radius: 25px;
+}
+
+.pagination a:hover:not(.active2) {
+    background-color: rgb(202, 202, 202);
+    border-radius: 5px;
+}

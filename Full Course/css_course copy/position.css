@@ -1,0 +1,17 @@
+#box1 {
+    width: 200px;
+    height: 200px;
+    background-color: hsl(196, 86%, 58%);
+    position: sticky;
+    top: 0px;
+    left: 0px;
+}
+
+#box2 {
+    width: 100px;
+    height: 100px;
+    background-color: hsl(0, 90%, 60%);
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
